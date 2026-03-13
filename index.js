@@ -26,30 +26,30 @@ function plus3Home() {
   console.log(scoreHomeEl);
 }
 
-let scoreGuestEl = document.getElementById("score-guest");
+let scoreAwayEl = document.getElementById("score-away");
 
-let plus1GuestBtn = document.getElementById("plus-1-Guest-Btn");
+let plus1AwayBtn = document.getElementById("plus-1-Away-Btn");
 
-let plus2GuestBtn = document.getElementById("plus-2-Guest-Btn");
+let plus2AwayBtn = document.getElementById("plus-2-Away-Btn");
 
-let plus3GuestBtn = document.getElementById("plus-3-Guest-Btn");
+let plus3AwayBtn = document.getElementById("plus-3-Away-Btn");
 
-let scoreGuest = 0;
+let scoreAway = 0;
 
-function plus1Guest() {
-  scoreGuest++;
-  scoreGuestEl.textContent = scoreGuest;
-  console.log(scoreGuestEl);
+function plus1Away() {
+  scoreAway++;
+  scoreAwayEl.textContent = scoreAway;
+  console.log(scoreAwayEl);
 }
 
-function plus2Guest() {
-  scoreGuest += 2;
-  scoreGuestEl.textContent = scoreGuest;
-  console.log(scoreGuestEl);
+function plus2Away() {
+  scoreAway += 2;
+  scoreAwayEl.textContent = scoreAway;
+  console.log(scoreAwayEl);
 }
 
-function plus3Guest() {
-  scoreGuest += 3;
-  scoreGuestEl.textContent = scoreGuest;
-  console.log(scoreGuestEl);
+function plus3Away() {
+  scoreAway += 3;
+  scoreAwayEl.textContent = scoreAway;
+  console.log(scoreAwayEl);
 }
